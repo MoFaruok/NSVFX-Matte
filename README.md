@@ -45,7 +45,7 @@ The distribution will separate the Nuke tool, portable runtime, and model weight
 
 ## Models
 
-The model guide will list the tested filenames, download sources, and installation folders.
+Read the [Model Download & Setup Guide](MODELS.md) for download links, exact filenames, and installation folders.
 
 Some models may require an account and acceptance of their provider's terms.
 
