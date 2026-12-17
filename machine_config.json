@@ -1,0 +1,12 @@
+{
+  "python_exe": "@PACKAGE@/runtime/python.exe",
+  "models_root": "@PACKAGE@/Nuke/Model",
+  "cache_root": "@PACKAGE@/cache",
+  "model_search_paths": [],
+  "portable": true,
+  "sam2_model": "@PACKAGE@/Nuke/Model/SAM2/sam2_hiera_large.pt",
+  "sam31_model": "@PACKAGE@/Nuke/Model/SAM3.1/sam3.1_multiplex_fp16.safetensors",
+  "detect_model": "@PACKAGE@/Nuke/Model/YOLO/yolo26x-seg.pt",
+  "matte_only": true,
+  "tool_id": "roto"
+}
