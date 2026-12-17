@@ -1,0 +1,26 @@
+# Portable Python runtime
+/runtime/
+/python_embeded/
+
+# Model weights
+/Nuke/Model/
+/models/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Generated files
+/cache/
+/cache_network/
+/dist/
+/build/
+__pycache__/
+*.py[cod]
+*.log
+
+# Local settings and credentials
+server.json
+.env
+.env.*
+!.env.example
