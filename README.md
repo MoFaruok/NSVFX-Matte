@@ -39,15 +39,23 @@ Select an object, refine your selection, and generate tracked mattes for composi
 
 ## Downloads
 
-Public release packages and the model setup guide are being prepared.
+### [Download NSVFX-Matte — Public Beta](https://github.com/MoFaruok/NSVFX-Matte/releases)
 
-The distribution will separate the Nuke tool, portable runtime, and model weights so users can update the tool without downloading everything again.
+Download these four files from the release:
 
-## Models
+- NSVFX-Matte-Tool-1.5.zip
+- NSVFX-Runtime-1.5.part1.rar
+- NSVFX-Runtime-1.5.part2.rar
+- NSVFX-Runtime-1.5.part3.rar
 
-Read the [Model Download & Setup Guide](MODELS.md) for download links, exact filenames, and installation folders.
+Keep all runtime parts together and extract starting from part1.rar.
 
-Some models may require an account and acceptance of their provider's terms.
+Model weights are downloaded separately.
+
+[Installation Guide](INSTALLATION.md) · [Model Setup Guide](MODELS.md)
+
+Use the release files for installation. GitHub's “Code → Download ZIP” does not include the complete tool package or runtime.
+
 
 ## Feedback
 
